@@ -13606,9 +13606,9 @@ __metadata:
   linkType: hard
 
 "@types/lodash@npm:^4.14.167, @types/lodash@npm:^4.14.178, @types/lodash@npm:^4.14.182, @types/lodash@npm:^4.14.191, @types/lodash@npm:^4.14.92":
-  version: 4.14.195
-  resolution: "@types/lodash@npm:4.14.195"
-  checksum: 6d733276df592614a0943a0053056140398b3c263cdf2557d4301b3a47b07ff561926cb9339a4725acbc7d8766f91ded218df11e0a4288cee369eafb5141d94d
+  version: 4.17.28
+  resolution: "@types/lodash@npm:4.17.28"
+  checksum: f1f4277e33628bb1cadb88dfff8086ce2ef89d4b8755a3f63319ccc34b8fed006c9b4aa0b9d5ebcde1eb687cc041f502dd62313512b8c5a5518a1a07a71c3d46
   languageName: node
   linkType: hard
 
