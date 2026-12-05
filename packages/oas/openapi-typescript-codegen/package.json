@@ -45,7 +45,7 @@
     "@types/node": "18.11.9",
     "@types/node-fetch": "2.6.2",
     "@types/pascalcase": "^1.0.1",
-    "@types/qs": "6.9.7",
+    "@types/qs": "6.15.1",
     "abort-controller": "3.0.0",
     "axios": "1.2.0",
     "form-data": "4.0.0",
